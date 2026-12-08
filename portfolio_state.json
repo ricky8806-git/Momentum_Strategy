@@ -1,43 +1,13 @@
 {
   "holdings": {
-    "MCK": {
-      "shares": 3.0,
-      "entry_price": 1051.6700439453125,
-      "entry_date": "2026-11-09"
-    },
-    "BDX": {
-      "shares": 19.0,
-      "entry_price": 209.2899932861328,
-      "entry_date": "2026-11-09"
-    },
-    "CAH": {
-      "shares": 15.0,
-      "entry_price": 265.5799865722656,
-      "entry_date": "2026-11-09"
-    },
     "LH": {
       "shares": 11.0,
       "entry_price": 357.25,
       "entry_date": "2026-11-09"
     },
-    "MRSH": {
-      "shares": 24.0,
-      "entry_price": 209.16000366210938,
-      "entry_date": "2026-11-23"
-    },
-    "AJG": {
-      "shares": 17.0,
-      "entry_price": 281.8900146484375,
-      "entry_date": "2026-11-23"
-    },
     "VLTO": {
       "shares": 42.0,
       "entry_price": 116.98999786376953,
-      "entry_date": "2026-11-23"
-    },
-    "IDXX": {
-      "shares": 7.0,
-      "entry_price": 688.6099853515625,
       "entry_date": "2026-11-23"
     },
     "REGN": {
@@ -55,19 +25,9 @@
       "entry_price": 196.30999755859375,
       "entry_date": "2026-11-30"
     },
-    "AMGN": {
-      "shares": 8.0,
-      "entry_price": 468.0,
-      "entry_date": "2026-11-30"
-    },
     "ALLE": {
       "shares": 19.0,
       "entry_price": 192.1199951171875,
-      "entry_date": "2026-11-30"
-    },
-    "ADP": {
-      "shares": 12.0,
-      "entry_price": 316.7200012207031,
       "entry_date": "2026-11-30"
     },
     "ROP": {
@@ -84,9 +44,54 @@
       "shares": 21.0,
       "entry_price": 176.69000244140625,
       "entry_date": "2026-11-30"
+    },
+    "PANW": {
+      "shares": 8.0,
+      "entry_price": 461.2900085449219,
+      "entry_date": "2026-12-07"
+    },
+    "P": {
+      "shares": 34.0,
+      "entry_price": 114.83000183105469,
+      "entry_date": "2026-12-07"
+    },
+    "BIIB": {
+      "shares": 12.0,
+      "entry_price": 308.0,
+      "entry_date": "2026-12-07"
+    },
+    "ACN": {
+      "shares": 15.0,
+      "entry_price": 254.0,
+      "entry_date": "2026-12-07"
+    },
+    "CRWD": {
+      "shares": 14.0,
+      "entry_price": 270.9849853515625,
+      "entry_date": "2026-12-07"
+    },
+    "SN": {
+      "shares": 15.0,
+      "entry_price": 257.2799987792969,
+      "entry_date": "2026-12-07"
+    },
+    "CRL": {
+      "shares": 10.0,
+      "entry_price": 355.95001220703125,
+      "entry_date": "2026-12-07"
+    },
+    "RVTY": {
+      "shares": 25.0,
+      "entry_price": 155.27999877929688,
+      "entry_date": "2026-12-07"
+    },
+    "MRNA": {
+      "shares": 15.0,
+      "entry_price": 246.39999389648438,
+      "entry_date": "2026-12-07"
     }
   },
-  "spy_shares": 1.5740512491496743,
-  "last_rebalance": "2026-11-30",
-  "nav": 89502.17
+  "spy_shares": 1.8023058095463464,
+  "last_rebalance": "2026-12-07",
+  "nav": 91702.66
 }
